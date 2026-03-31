@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saveur — Delicious Recipes</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Saveur<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="recipe1.html">Recipes</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" placeholder="Search recipes..." />
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-eyebrow">Fresh from the kitchen</span>
+      <h1>Cook with <em>love,</em><br>eat with joy</h1>
+      <p>Discover handcrafted recipes — from quick weeknight dinners to indulgent weekend feasts, every dish tested with care.</p>
+      <a href="recipe1.html" class="btn btn-primary">Explore Recipes &rarr;</a>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section" style="padding-bottom: 0;">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2 class="section-title">Browse by category</h2>
+      </div>
+      <div class="cat-pills">
+        <span class="cat-pill active">🍽️ All</span>
+        <a href="recipe1.html" class="cat-pill">🍝 Pasta</a>
+        <a href="recipe2.html" class="cat-pill">🍜 Soups</a>
+        <a href="recipe3.html" class="cat-pill">🥞 Breakfast</a>
+        <a href="recipe4.html" class="cat-pill">🥗 Salads</a>
+        <a href="recipe5.html" class="cat-pill">🧁 Baking</a>
+        <span class="cat-pill">🌱 Vegan</span>
+        <span class="cat-pill">🥩 Grilling</span>
+        <span class="cat-pill">🍮 Desserts</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED BANNER -->
+  <section class="section" style="padding-top: 2rem;">
+    <div class="section-inner">
+      <div class="featured-banner">
+        <div class="banner-text">
+          <p class="banner-label">Recipe of the week</p>
+          <h2 class="banner-title">Risotto al Limone</h2>
+          <p class="banner-desc">Creamy, bright, and impossibly satisfying. This classic Northern Italian rice dish comes together in under 40 minutes with just a handful of pantry ingredients.</p>
+          <a href="recipe1.html" class="btn btn-white">View Recipe &rarr;</a>
+        </div>
+        <div class="banner-emoji">🍋</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED RECIPES -->
+  <section class="section" style="padding-top: 0;">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2 class="section-title">Featured recipes</h2>
+        <a href="recipe1.html" class="see-all">View all &rarr;</a>
+      </div>
+      <div class="recipe-grid">
+
+        <a href="recipe1.html" class="recipe-card">
+          <div class="card-img" style="background:#F5DCC8;">
+            <span>🍝</span>
+            <span class="card-badge">⭐ 4.9</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-cat">Pasta</span>
+              <span class="card-diff">· Easy</span>
+            </div>
+            <h3 class="card-title">Spaghetti Carbonara</h3>
+            <p class="card-desc">The Roman classic — silky egg sauce, crispy guanciale, and Pecorino Romano.</p>
+            <div class="card-footer">
+              <span class="card-time"><span>⏱</span> 25 min</span>
+              <span class="btn btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">View</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="recipe2.html" class="recipe-card">
+          <div class="card-img" style="background:#D4E8D4;">
+            <span>🍜</span>
+            <span class="card-badge">⭐ 4.8</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-cat">Soups</span>
+              <span class="card-diff">· Medium</span>
+            </div>
+            <h3 class="card-title">Thai Green Curry</h3>
+            <p class="card-desc">Fragrant coconut broth with lemongrass, kaffir lime, and crisp vegetables.</p>
+            <div class="card-footer">
+              <span class="card-time"><span>⏱</span> 35 min</span>
+              <span class="btn btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">View</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="recipe3.html" class="recipe-card">
+          <div class="card-img" style="background:#FEF2CC;">
+            <span>🥞</span>
+            <span class="card-badge">⭐ 4.7</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-cat">Breakfast</span>
+              <span class="card-diff">· Easy</span>
+            </div>
+            <h3 class="card-title">Fluffy Buttermilk Pancakes</h3>
+            <p class="card-desc">Weekend-worthy pancakes with crisp edges and a cloud-like centre.</p>
+            <div class="card-footer">
+              <span class="card-time"><span>⏱</span> 20 min</span>
+              <span class="btn btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">View</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="recipe4.html" class="recipe-card">
+          <div class="card-img" style="background:#D4ECD4;">
+            <span>🥗</span>
+            <span class="card-badge">⭐ 4.6</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-cat">Salads</span>
+              <span class="card-diff">· Easy</span>
+            </div>
+            <h3 class="card-title">Niçoise Salad</h3>
+            <p class="card-desc">A Provençal classic with tuna, soft-boiled eggs, and a sharp Dijon dressing.</p>
+            <div class="card-footer">
+              <span class="card-time"><span>⏱</span> 20 min</span>
+              <span class="btn btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">View</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="recipe5.html" class="recipe-card">
+          <div class="card-img" style="background:#F0D4E8;">
+            <span>🎂</span>
+            <span class="card-badge">⭐ 5.0</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-cat">Baking</span>
+              <span class="card-diff">· Hard</span>
+            </div>
+            <h3 class="card-title">Chocolate Layer Cake</h3>
+            <p class="card-desc">Three tiers of deep chocolate sponge with dark ganache and Swiss meringue buttercream.</p>
+            <div class="card-footer">
+              <span class="card-time"><span>⏱</span> 90 min</span>
+              <span class="btn btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">View</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="recipe1.html" class="recipe-card">
+          <div class="card-img" style="background:#FFF5CC;">
+            <span>🍋</span>
+            <span class="card-badge">⭐ 4.9</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-cat">Pasta</span>
+              <span class="card-diff">· Medium</span>
+            </div>
+            <h3 class="card-title">Risotto al Limone</h3>
+            <p class="card-desc">Bright lemon risotto with Parmesan and a generous knob of cold butter.</p>
+            <div class="card-footer">
+              <span class="card-time"><span>⏱</span> 40 min</span>
+              <span class="btn btn-outline" style="padding:0.4rem 1rem; font-size:0.8rem;">View</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav-logo">Saveur<span>.</span></span>
+          <p>A curated collection of recipes made with love. From weeknight dinners to weekend bakes — there's always something delicious waiting.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Recipes</h4>
+          <ul>
+            <li><a href="recipe1.html">Spaghetti Carbonara</a></li>
+            <li><a href="recipe2.html">Thai Green Curry</a></li>
+            <li><a href="recipe3.html">Buttermilk Pancakes</a></li>
+            <li><a href="recipe4.html">Niçoise Salad</a></li>
+            <li><a href="recipe5.html">Chocolate Layer Cake</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Saveur. Cooking Recipes Website — Web Development Assignment.</p>
+        <span class="enrollment">Enrollment No: SAU\FET\B.TECH(CSE)\2025\095</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
